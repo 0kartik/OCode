@@ -326,10 +326,10 @@ Full-Stack Developer
 
 <p>
   <a href="https://github.com/your-username">
-    <img src="https://img.shields.io/badge/GitHub-your--username-181717?style=flat-square&logo=github" />
+    <img src="https://img.shields.io/badge/GitHub-0kartik?style=flat-square&logo=github" />
   </a>
   <a href="https://linkedin.com/in/your-profile">
-    <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat-square&logo=linkedin" />
+    <img src="https://img.shields.io/badge/LinkedIn-Connect-janardan-kartikeya-agnihotram?style=flat-square&logo=linkedin" />
   </a>
 </p>
 
